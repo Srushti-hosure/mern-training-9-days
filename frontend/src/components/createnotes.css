@@ -1,0 +1,86 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* Main Container */
+.book-creation-main-container {
+  width: 100%;
+  min-height: 100vh;
+  background: #f4f7fc;
+background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6QgH1pd3KUYlGsPyV2XwzsV_Xpe_ginlOG-jp9cQMZQdp_A9OSl9ZSRc&s=10");
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px;
+}
+
+/* Heading */
+.book-creation-main-container h1 {
+  font-size: 40px;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+/* Input Fields */
+.book-creation-main-container input {
+  width: 400px;
+  padding: 14px 18px;
+  margin-bottom: 20px;
+
+  border: 1px solid #ccc;
+  border-radius: 8px;
+
+  font-size: 16px;
+  outline: none;
+
+  transition: 0.3s;
+}
+
+.book-creation-main-container input:focus {
+  border-color: #28a745;
+  box-shadow: 0 0 8px rgba(40, 167, 69, 0.3);
+}
+
+/* Button */
+.book-creation-main-container button {
+  width: 400px;
+  padding: 14px;
+
+  background: #28a745;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.book-creation-main-container button:hover {
+  background: #218838;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .book-creation-main-container {
+    padding: 20px;
+  }
+
+  .book-creation-main-container h1 {
+    font-size: 30px;
+  }
+
+  .book-creation-main-container input,
+  .book-creation-main-container button {
+    width: 100%;
+  }
+}

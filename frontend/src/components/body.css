@@ -1,0 +1,197 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2xbMhzv2oYOricBEmFr4NaXQaXQbil76yuZtffoEhCllx3s8boLS7891U&s=10");
+  min-height: 100vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Top Section */
+.logout-box {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logout-box div {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Search Bar */
+.searchbar {
+  width: 300px;
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 16px;
+}
+
+.searchbar:focus {
+  border-color: #007bff;
+}
+
+/* Buttons */
+.createbutton-style,
+.logout-style,
+.add-to-cart-style {
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.createbutton-style {
+  background-color: #28a745;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.createbutton-style:hover {
+  background-color: #218838;
+}
+
+.createbutton-style a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.logout-style {
+  background-color: crimson;
+  padding: 15px 25px;
+}
+
+.logout-style:hover {
+  background-color: darkred;
+}
+
+.logout-style a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.cart-button-style {
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+  width: 130px;
+  padding: 12px;
+  border-radius: 5px;
+  border: none;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cart-button-style a {
+  color: white;
+  text-decoration: none;
+}
+
+.cart-button-style:hover {
+  box-shadow: 0 5px 15px rgba(255, 87, 34, 0.4);
+  transform: scale(1.05);
+}
+
+/* Heading */
+h1 {
+  margin: 25px 0;
+  color: #333;
+}
+
+/* Cards Container */
+.card-container {
+  width: 90%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 260px);
+  justify-content: center;
+  gap: 25px;
+  padding-bottom: 30px;
+}
+
+/* Card */
+.card {
+  width: 260px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+  padding-bottom: 15px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* Image */
+.img-style-book {
+  width: 260px;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Card Content */
+.card h4,
+.card h3,
+.card p {
+  padding: 8px 15px;
+}
+
+.price-row-style {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+
+/* Add to Cart */
+.add-to-cart-style {
+  background-color: royalblue;
+  color: white;
+  padding: 10px 15px;
+  font-weight: bold;
+}
+
+.add-to-cart-style:hover {
+  background-color: #003cb3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .logout-box div {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .searchbar {
+    width: 100%;
+  }
+
+  .createbutton-style,
+  .logout-style,
+  .cart-button-style {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .card-container {
+    grid-template-columns: repeat(auto-fill, 260px);
+  }
+}
